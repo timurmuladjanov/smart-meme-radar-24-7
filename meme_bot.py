@@ -143,7 +143,7 @@ def stream_1_insider_wallets(wallets_map, sent_set):
         return 0
 
     now_ts = int(time.time())
-    cutoff_ts = now_ts - 1500  # Проверяем сделки за последние 25 минут (с запасом)
+    cutoff_ts = now_ts - 5400  # Проверяем сделки за последние 90 минут (с запасом)
     found = 0
 
     for wallet, label in sorted(wallets_map.items()):
